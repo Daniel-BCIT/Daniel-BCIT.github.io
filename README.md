@@ -1,5 +1,7 @@
 # Daniel-BCIT.github.io
 
-## This Repo is meant for my personal website to showoff any cool projects i have done and things i have learnt
+## This GitHub Repository is meant for the development and builds of my personal website
 
-## It will also display the things i am currently learning right now.
+## The website will be used to showoff any cool projects I have completed and other cool things i have learnt so far
+
+## It will also display the things i am currently working on as well as other topics I am learning right now
